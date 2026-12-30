@@ -1,0 +1,6 @@
+{
+  "name": "VeriTrace AI",
+  "description": "Grounded software spec-to-compliance checker. Verify technical documents against security requirements using semantic retrieval and Gemini contextual reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
